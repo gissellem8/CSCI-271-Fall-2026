@@ -1,4 +1,4 @@
-## Assignments 4: mult_table.cpp, menu_validate.cpp
+## Assignment 4: mult_table.cpp, menu_validate.cpp
 
 This repo contains mult_table.cpp and menu_validate.cpp
 
