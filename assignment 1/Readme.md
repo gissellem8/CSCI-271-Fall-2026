@@ -1,4 +1,4 @@
-// Assignment 1: 
+## Assignments 1
 
 hello.cpp - asks for the users name and greets them 
 This repo contains hello.cpp, a program that asks for the user's name and greets them by name. 
