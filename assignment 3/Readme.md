@@ -1,4 +1,4 @@
-## Assignments 3: temp_check.cpp, eligibility.cpp, & flowchart2.png
+## Assignment 3: temp_check.cpp, eligibility.cpp, & flowchart2.png
 
 This repo contains temp_check.cpp, eligibility.cpp, and flowchart2.png  
 
